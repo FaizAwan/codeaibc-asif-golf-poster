@@ -1,2 +1,5 @@
-# codeaibc-asif-golf-poster
-Blank HTML project by Asif
+# Blank HTML project
+
+Built by **Asif** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/asif/golf-poster/
